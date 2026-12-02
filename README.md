@@ -14,12 +14,16 @@
 
 ---
 
-### 🚀 PROYECTO DESTACADO / PINNED
+### 🚀 PROYECTOS DESTACADOS / PINNED
 
 <div align="center">
 
 <a href="https://github.com/XDavider/RiftBard">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=XDavider&repo=RiftBard&theme=tokyonight&border_color=f59e0b&title_color=f59e0b&icon_color=38bdf8" alt="RiftBard Pin" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=XDavider&repo=RiftBard&bg_color=0d1117&border_color=30363d&title_color=ffffff&text_color=9ca3af&icon_color=ffffff" alt="RiftBard Pin" />
+</a>
+
+<a href="https://github.com/XDavider/Surfitos">
+  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=XDavider&repo=Surfitos&bg_color=0d1117&border_color=30363d&title_color=ffffff&text_color=9ca3af&icon_color=ffffff" alt="RiftBard Pin" />
 </a>
 
 <br/>
